@@ -25,6 +25,45 @@ export default function Home() {
           </button>
         </div>
       </section>
+      <section className="bg-slate-900 px-6 py-20 sm:px-10 lg:px-16">
+        <div className="mx-auto max-w-6xl">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">
+              Built for better study habits
+            </p>
+
+            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+              Everything you need to study with direction.
+            </h2>
+          </div>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6">
+              <h3 className="text-xl font-semibold">Personalized planning</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Build a realistic study plan around your subjects, deadlines, and
+                available time.
+              </p>
+            </article>
+
+            <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6">
+              <h3 className="text-xl font-semibold">Focus tracking</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Record focused study sessions and understand how much time you
+                actually spend learning.
+              </p>
+            </article>
+
+            <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6">
+              <h3 className="text-xl font-semibold">Progress insights</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Discover completed work, weak topics, and the next revision that
+                deserves your attention.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

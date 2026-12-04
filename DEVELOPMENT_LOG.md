@@ -34,6 +34,7 @@
 - Added responsive Tailwind CSS styling.
 - Verified the landing page in the browser.
 - Verified ESLint and the production build after the UI change.
+- Added responsive feature-highlight cards to the landing page.
 
 ## Current Technology
 
