@@ -1,11 +1,12 @@
+import Link from "next/link";
 export default function Home() {
   return (
     <main className="min-h-screen bg-slate-950 text-white">
       <nav className="border-b border-slate-800">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 sm:px-10 lg:px-16">
-          <a href="/" className="text-xl font-bold tracking-tight">
+          <Link href="/" className="text-xl font-bold tracking-tight">
             StudyPilot <span className="text-cyan-300">AI</span>
-          </a>
+          </Link>
 
           <div className="hidden items-center gap-8 text-sm text-slate-300 md:flex">
             <a className="transition hover:text-cyan-300" href="#features">

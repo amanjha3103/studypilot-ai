@@ -38,6 +38,10 @@
 - Added responsive landing-page navigation.
 - Connected navigation links to page sections.
 - Added the three-step “How it works” section.
+- Created the `/dashboard` route.
+- Added a dashboard layout with shared branding.
+- Fixed internal navigation using Next.js `Link`.
+- Verified ESLint after the navigation fix.
 
 ## Current Technology
 
