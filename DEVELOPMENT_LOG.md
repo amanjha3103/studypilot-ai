@@ -1,0 +1,88 @@
+# StudyPilot AI Development Log
+
+## Project
+
+- Name: StudyPilot AI
+- Tagline: Plan smarter. Study consistently. Learn better.
+- Root directory: Project 1
+- Package name: studypilot-ai
+
+## Current Progress
+
+- Current phase: Phase 2 — Next.js Project Initialization
+- Current step: Foundation verification
+- Status: Complete
+
+## Completed Work
+
+- Confirmed the project directory.
+- Verified Node.js installation.
+- Verified npm installation.
+- Verified Git installation.
+- Installed and verified pnpm.
+- Confirmed the local Git repository.
+- Confirmed the Next.js App Router structure.
+- Started the Next.js development server.
+- Opened the application in the browser.
+- Customized the homepage heading.
+- Verified Fast Refresh.
+- Verified ESLint.
+- Verified TypeScript.
+- Verified the production build.
+- Changed the package name to `studypilot-ai`.
+
+## Current Technology
+
+- Next.js 16.5.0
+- React 19.3.1
+- TypeScript
+- Tailwind CSS
+- ESLint
+- pnpm 12.26.0
+- Git
+
+## Important Files
+
+- `app/page.tsx`
+- `app/layout.tsx`
+- `app/globals.css`
+- `package.json`
+- `tsconfig.json`
+- `next.config.ts`
+- `AGENTS.md`
+- `DEVELOPMENT_LOG.md`
+
+## Verification Results
+
+- Development server: Passed
+- Browser homepage: Passed
+- ESLint: Passed
+- TypeScript check: Passed
+- Production build: Passed
+- Git status: Clean
+
+## Concepts Learned
+
+- React versus Next.js
+- Next.js App Router
+- Server and client responsibilities
+- TypeScript basics
+- Package managers
+- pnpm
+- Current working directory
+- Fast Refresh
+- Git status, diff, staging, and commits
+- Production builds
+
+## Pending Work
+
+- Review the project structure in more detail.
+- Build the StudyPilot AI UI foundation.
+- Configure reusable UI components.
+- Add PostgreSQL and Prisma.
+- Implement authentication.
+- Build core study-management features.
+
+## Next Step
+
+Begin the UI foundation by replacing the starter homepage with the first StudyPilot AI landing page structure.
