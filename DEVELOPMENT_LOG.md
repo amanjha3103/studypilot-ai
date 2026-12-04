@@ -35,6 +35,9 @@
 - Verified the landing page in the browser.
 - Verified ESLint and the production build after the UI change.
 - Added responsive feature-highlight cards to the landing page.
+- Added responsive landing-page navigation.
+- Connected navigation links to page sections.
+- Added the three-step “How it works” section.
 
 ## Current Technology
 

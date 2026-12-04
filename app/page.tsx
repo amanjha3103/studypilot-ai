@@ -1,6 +1,31 @@
 export default function Home() {
   return (
     <main className="min-h-screen bg-slate-950 text-white">
+      <nav className="border-b border-slate-800">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 sm:px-10 lg:px-16">
+          <a href="/" className="text-xl font-bold tracking-tight">
+            StudyPilot <span className="text-cyan-300">AI</span>
+          </a>
+
+          <div className="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+            <a className="transition hover:text-cyan-300" href="#features">
+              Features
+            </a>
+
+            <a className="transition hover:text-cyan-300" href="#how-it-works">
+              How it works
+            </a>
+
+            <button className="rounded-full border border-slate-700 px-4 py-2 transition hover:border-cyan-300 hover:text-cyan-300">
+              Sign in
+            </button>
+          </div>
+
+          <button className="rounded-full bg-cyan-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 md:hidden">
+            Menu
+          </button>
+        </div>
+      </nav>
       <section className="mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-6 py-24 sm:px-10 lg:px-16">
         <p className="mb-6 text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">
           AI-powered study planning
@@ -25,7 +50,7 @@ export default function Home() {
           </button>
         </div>
       </section>
-      <section className="bg-slate-900 px-6 py-20 sm:px-10 lg:px-16">
+      <section id="features" className="bg-slate-900 px-6 py-20 sm:px-10 lg:px-16">
         <div className="mx-auto max-w-6xl">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">
@@ -61,6 +86,46 @@ export default function Home() {
                 deserves your attention.
               </p>
             </article>
+          </div>
+        </div>
+      </section>
+      <section
+        id="how-it-works"
+        className="border-t border-slate-800 px-6 py-20 sm:px-10 lg:px-16"
+      >
+        <div className="mx-auto max-w-6xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">
+            Simple study workflow
+          </p>
+
+          <h2 className="mt-4 max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
+            Turn an overwhelming syllabus into your next clear step.
+          </h2>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            <div>
+              <p className="text-4xl font-bold text-cyan-300">01</p>
+              <h3 className="mt-4 text-xl font-semibold">Plan</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Add your subjects, topics, deadlines, and available study hours.
+              </p>
+            </div>
+
+            <div>
+              <p className="text-4xl font-bold text-cyan-300">02</p>
+              <h3 className="mt-4 text-xl font-semibold">Study</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Follow focused tasks and record the time you spend learning.
+              </p>
+            </div>
+
+            <div>
+              <p className="text-4xl font-bold text-cyan-300">03</p>
+              <h3 className="mt-4 text-xl font-semibold">Improve</h3>
+              <p className="mt-3 leading-7 text-slate-300">
+                Use progress insights to revise weak topics and adapt your plan.
+              </p>
+            </div>
           </div>
         </div>
       </section>
