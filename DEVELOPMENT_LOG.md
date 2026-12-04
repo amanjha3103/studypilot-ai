@@ -42,6 +42,8 @@
 - Added a dashboard layout with shared branding.
 - Fixed internal navigation using Next.js `Link`.
 - Verified ESLint after the navigation fix.
+- Added responsive dashboard sidebar navigation.
+- Added navigation data using a typed React-friendly structure.
 
 ## Current Technology
 
