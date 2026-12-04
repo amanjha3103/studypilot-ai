@@ -44,6 +44,7 @@
 - Verified ESLint after the navigation fix.
 - Added responsive dashboard sidebar navigation.
 - Added navigation data using a typed React-friendly structure.
+- Added dashboard summary cards for study time, tasks, and streaks.
 
 ## Current Technology
 
