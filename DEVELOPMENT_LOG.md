@@ -45,6 +45,13 @@
 - Added responsive dashboard sidebar navigation.
 - Added navigation data using a typed React-friendly structure.
 - Added dashboard summary cards for study time, tasks, and streaks.
+- Installed Prisma 7 and Prisma Client.
+- Configured PostgreSQL with a local Prisma development database.
+- Created the initial User model.
+- Applied the first database migration.
+- Generated Prisma Client.
+- Created a reusable Prisma Client instance.
+- Added and verified the `/api/db-test` route.
 
 ## Current Technology
 
