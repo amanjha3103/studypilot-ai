@@ -63,6 +63,10 @@
 - Added the authentication client.
 - Built and tested the sign-up page.
 - Protected the dashboard with server-side session checks.
+- Added sign-in page.
+- Added session-based dashboard protection.
+- Added Suspense handling for request-time authentication data.
+- Verified sign-up and sign-in flows locally.
 ## Current Technology
 
 - Next.js 16.5.0

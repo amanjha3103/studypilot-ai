@@ -1,7 +1,7 @@
 import { auth } from "@/app/lib/auth";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
-
+import { Suspense } from "react";
 const summaryCards = [
   {
     label: "Study time this week",
@@ -20,7 +20,21 @@ const summaryCards = [
   },
 ];
 
-export default async function DashboardPage() {
+export default function DashboardPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="p-12 text-slate-300">
+          Loading your dashboard...
+        </div>
+      }
+    >
+      <DashboardContent />
+    </Suspense>
+  );
+}
+
+async function DashboardContent() {
   const session = await auth.api.getSession({
     headers: await headers(),
   });
