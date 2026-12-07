@@ -67,6 +67,11 @@
 - Added session-based dashboard protection.
 - Added Suspense handling for request-time authentication data.
 - Verified sign-up and sign-in flows locally.
+- Added the authenticated Subjects page.
+- Added the Subject creation form.
+- Added Zod request validation.
+- Added the protected POST `/api/subjects` endpoint.
+- Verified subject creation and display.
 ## Current Technology
 
 - Next.js 16.5.0
