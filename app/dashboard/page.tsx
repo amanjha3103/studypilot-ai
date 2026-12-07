@@ -1,3 +1,7 @@
+import { auth } from "@/app/lib/auth";
+import { headers } from "next/headers";
+import { redirect } from "next/navigation";
+
 const summaryCards = [
   {
     label: "Study time this week",
@@ -16,7 +20,14 @@ const summaryCards = [
   },
 ];
 
-export default function DashboardPage() {
+export default async function DashboardPage() {
+  const session = await auth.api.getSession({
+    headers: await headers(),
+  });
+
+  if (!session) {
+    redirect("/sign-up");
+  }
   return (
     <div className="px-6 py-12 sm:px-10 lg:px-12">
       <div>

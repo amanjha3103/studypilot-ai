@@ -56,6 +56,13 @@
 - Configured a separate local shadow database for Prisma migrations.
 - Applied the Subject migration successfully.
 - Generated Prisma Client after the schema update.
+- Installed Better Auth and its Prisma adapter.
+- Generated and migrated Better Auth database models.
+- Added the Better Auth server configuration.
+- Added the `/api/auth/[...all]` route.
+- Added the authentication client.
+- Built and tested the sign-up page.
+- Protected the dashboard with server-side session checks.
 ## Current Technology
 
 - Next.js 16.5.0
