@@ -52,7 +52,10 @@
 - Generated Prisma Client.
 - Created a reusable Prisma Client instance.
 - Added and verified the `/api/db-test` route.
-
+- Added the Subject model and User-to-Subject relationship.
+- Configured a separate local shadow database for Prisma migrations.
+- Applied the Subject migration successfully.
+- Generated Prisma Client after the schema update.
 ## Current Technology
 
 - Next.js 16.5.0
