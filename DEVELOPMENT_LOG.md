@@ -72,6 +72,9 @@
 - Added Zod request validation.
 - Added the protected POST `/api/subjects` endpoint.
 - Verified subject creation and display.
+- Added the Topic model and Subject-to-Topic relationship.
+- Applied the Topic database migration.
+- Added protected topic creation with subject ownership validation.
 ## Current Technology
 
 - Next.js 16.5.0
