@@ -4,7 +4,7 @@ import { prisma } from "@/app/lib/prisma";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import TaskForm from "./task-form";
-
+import TaskStatusButton from "./task-status-button";
 
 
 export default function TasksPage() {
@@ -97,6 +97,7 @@ async function TasksContent() {
                 <span className="h-fit rounded-full bg-slate-800 px-3 py-1 text-sm text-slate-300">
                   {task.status}
                 </span>
+                <TaskStatusButton taskId={task.id} currentStatus={task.status} />
               </div>
             </article>
           ))}

@@ -85,6 +85,10 @@
 - Added the Focus Timer page.
 - Added timer state and duration tracking.
 - Verified study-session persistence.
+- Added task status update API.
+- Added task completion interface.
+- Verified completed tasks appear correctly.
+- Verified analytics reflects completed tasks.
 ## Current Technology
 
 - Next.js 16.5.0
