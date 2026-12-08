@@ -80,6 +80,11 @@
 - Added protected task listing and creation API routes.
 - Added the authenticated Tasks page.
 - Fixed stale Prisma and Next.js development caches.
+- Added the StudySession model and status enum.
+- Added session start and completion API operations.
+- Added the Focus Timer page.
+- Added timer state and duration tracking.
+- Verified study-session persistence.
 ## Current Technology
 
 - Next.js 16.5.0
