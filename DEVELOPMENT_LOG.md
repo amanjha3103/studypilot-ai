@@ -75,6 +75,11 @@
 - Added the Topic model and Subject-to-Topic relationship.
 - Applied the Topic database migration.
 - Added protected topic creation with subject ownership validation.
+- Added the Task model and task status enum.
+- Applied the Task migration.
+- Added protected task listing and creation API routes.
+- Added the authenticated Tasks page.
+- Fixed stale Prisma and Next.js development caches.
 ## Current Technology
 
 - Next.js 16.5.0
