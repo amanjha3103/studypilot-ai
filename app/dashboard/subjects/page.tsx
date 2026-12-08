@@ -4,6 +4,7 @@ import { prisma } from "@/app/lib/prisma";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import SubjectForm from "./subject-form";
+import Link from "next/link";
 
 export default function SubjectsPage() {
   return (
@@ -56,16 +57,21 @@ async function SubjectsContent() {
       ) : (
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           {subjects.map((subject) => (
-            <article
+            <Link
               key={subject.id}
-              className="rounded-2xl border border-slate-800 bg-slate-900 p-6"
+              href={`/dashboard/subjects/${subject.id}`}
+              className="block rounded-2xl border border-slate-800 bg-slate-900 p-6 transition hover:border-cyan-300"
             >
               <h2 className="text-xl font-semibold">{subject.name}</h2>
 
               {subject.description && (
                 <p className="mt-3 text-slate-300">{subject.description}</p>
               )}
-            </article>
+
+              <p className="mt-4 text-sm text-cyan-300">
+                View topics →
+              </p>
+            </Link>
           ))}
         </div>
       )}
