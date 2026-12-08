@@ -3,6 +3,9 @@ import { auth } from "@/app/lib/auth";
 import { prisma } from "@/app/lib/prisma";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
+import TaskForm from "./task-form";
+
+
 
 export default function TasksPage() {
   return (
@@ -26,6 +29,18 @@ async function TasksContent() {
   if (!session) {
     redirect("/sign-in");
   }
+  const subjects = await prisma.subject.findMany({
+    where: {
+      userId: session.user.id,
+    },
+    select: {
+      id: true,
+      name: true,
+    },
+    orderBy: {
+      name: "asc",
+    },
+  });
 
   const tasks = await prisma.task.findMany({
     where: {
@@ -51,6 +66,8 @@ async function TasksContent() {
       <p className="mt-4 text-slate-300">
         Turn your study plan into clear, manageable actions.
       </p>
+
+      <TaskForm subjects={subjects} />
 
       {tasks.length === 0 ? (
         <div className="mt-10 rounded-2xl border border-dashed border-slate-700 p-8 text-slate-400">
