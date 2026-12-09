@@ -89,6 +89,13 @@
 - Added task completion interface.
 - Verified completed tasks appear correctly.
 - Verified analytics reflects completed tasks.
+- Installed the Vercel AI SDK and Google Gemini provider.
+- Added server-side Gemini configuration.
+- Added and verified a Gemini connection test.
+- Added structured AI study-plan generation.
+- Validated AI output with Zod.
+- Added the authenticated AI planner page.
+- Verified generated recommendations in the browser.
 ## Current Technology
 
 - Next.js 16.5.0
