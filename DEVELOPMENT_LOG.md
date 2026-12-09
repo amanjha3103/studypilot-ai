@@ -96,6 +96,11 @@
 - Validated AI output with Zod.
 - Added the authenticated AI planner page.
 - Verified generated recommendations in the browser.
+- Added protected AI plan acceptance API.
+- Validated accepted subject and topic ownership.
+- Used a Prisma transaction to create generated tasks.
+- Added the Accept Study Plan interface.
+- Verified accepted AI recommendations appear as tasks.
 ## Current Technology
 
 - Next.js 16.5.0

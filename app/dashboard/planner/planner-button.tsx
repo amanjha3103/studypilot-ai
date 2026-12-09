@@ -17,6 +17,8 @@ export default function PlannerButton() {
   >([]);
   const [errorMessage, setErrorMessage] = useState("");
   const [isLoading, setIsLoading] = useState(false);
+  const [isAccepting, setIsAccepting] = useState(false);
+  const [successMessage, setSuccessMessage] = useState("");
 
   async function generatePlan() {
     setErrorMessage("");
@@ -38,6 +40,39 @@ export default function PlannerButton() {
     setRecommendations(result.recommendations);
   }
 
+  async function acceptPlan() {
+  setErrorMessage("");
+  setSuccessMessage("");
+  setIsAccepting(true);
+
+  const response = await fetch("/api/ai/plan/accept", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      recommendations: recommendations.map((recommendation) => ({
+        subjectId: recommendation.subjectId,
+        topicId: recommendation.topicId,
+        title: recommendation.title,
+        durationMinutes: recommendation.durationMinutes,
+        priority: recommendation.priority,
+      })),
+    }),
+  });
+
+  const result = await response.json();
+
+  setIsAccepting(false);
+
+  if (!response.ok) {
+    setErrorMessage(result.error || "Unable to save the study plan.");
+    return;
+  }
+
+  setSuccessMessage("Study plan saved as tasks.");
+}
+
   return (
     <section className="mt-10 max-w-3xl">
       <button
@@ -51,6 +86,11 @@ export default function PlannerButton() {
       {errorMessage && (
         <p className="mt-5 rounded-lg bg-red-400/10 p-4 text-red-300">
           {errorMessage}
+        </p>
+      )}
+      {successMessage && (
+        <p className="mt-5 rounded-lg bg-emerald-400/10 p-4 text-emerald-300">
+            {successMessage}
         </p>
       )}
 
@@ -74,6 +114,15 @@ export default function PlannerButton() {
             </p>
           </article>
         ))}
+        {recommendations.length > 0 && (
+        <button
+            onClick={acceptPlan}
+            disabled={isAccepting}
+            className="mt-6 rounded-lg bg-emerald-400 px-5 py-3 font-semibold text-slate-950 disabled:opacity-60"
+        >
+            {isAccepting ? "Saving..." : "Accept study plan"}
+        </button>
+        )}
       </div>
     </section>
   );
