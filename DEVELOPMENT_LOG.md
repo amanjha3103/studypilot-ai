@@ -106,6 +106,10 @@
 - Added protected onboarding profile creation and update.
 - Added the onboarding form.
 - Verified onboarding redirects to the dashboard.
+- Connected onboarding preferences to AI plan generation.
+- Added daily study time, study style, and timezone to planner context.
+- Updated the AI prompt to respect student preferences.
+- Verified personalized plan generation.
 ## Current Technology
 
 - Next.js 16.5.0

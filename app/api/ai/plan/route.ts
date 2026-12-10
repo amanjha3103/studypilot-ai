@@ -40,6 +40,12 @@ export async function POST() {
     },
   });
 
+  const onboardingProfile = await prisma.onboardingProfile.findUnique({
+  where: {
+    userId: session.user.id,
+  },
+});
+
   if (subjects.length === 0) {
     return NextResponse.json(
       { error: "Add at least one subject before generating a plan." },
@@ -47,7 +53,14 @@ export async function POST() {
     );
   }
 
-  const context = subjects.map((subject) => ({
+  const context = {
+  studyPreferences: {
+    dailyStudyMinutes: onboardingProfile?.dailyStudyMinutes ?? 60,
+    preferredStudyStyle:
+      onboardingProfile?.preferredStudyStyle ?? "Focused sessions",
+    timezone: onboardingProfile?.timezone ?? "UTC",
+  },
+  subjects: subjects.map((subject) => ({
     subjectId: subject.id,
     subjectName: subject.name,
     examDate: subject.examDate?.toISOString() ?? null,
@@ -57,7 +70,8 @@ export async function POST() {
       difficulty: topic.difficulty,
       completed: topic.completed,
     })),
-  }));
+    })),
+};
 
   const result = await generateText({
     model: google("gemini-3.5-flash-lite"),
@@ -66,12 +80,9 @@ export async function POST() {
     }),
     system:
       "You are a careful study-planning assistant. Recommend realistic study tasks. Only use subjectId and topicId values supplied in the student context.",
-    prompt: `Create a short personalized study plan from this student context:
-
-${JSON.stringify(context, null, 2)}
-
-Return practical recommendations. Prioritize difficult and incomplete topics. Do not invent IDs.`,
-  });
+    prompt: `Create a short personalized study plan from this student context: ${JSON.stringify(context, null, 2)}
+            Respect the student's daily study minutes and preferred study style. Prioritize difficult and incomplete topics. Do not invent IDs.`,
+    });
 
   const plan = result.output;
 
