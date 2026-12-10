@@ -101,6 +101,11 @@
 - Used a Prisma transaction to create generated tasks.
 - Added the Accept Study Plan interface.
 - Verified accepted AI recommendations appear as tasks.
+- Added the OnboardingProfile model.
+- Applied the onboarding database migration.
+- Added protected onboarding profile creation and update.
+- Added the onboarding form.
+- Verified onboarding redirects to the dashboard.
 ## Current Technology
 
 - Next.js 16.5.0
