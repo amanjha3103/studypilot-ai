@@ -17,9 +17,12 @@ export default function Home() {
               How it works
             </a>
 
-            <button className="rounded-full border border-slate-700 px-4 py-2 transition hover:border-cyan-300 hover:text-cyan-300">
-              Sign in
-            </button>
+          <Link
+            href="/sign-in"
+            className="rounded-full border border-slate-700 px-4 py-2 transition hover:border-cyan-300 hover:text-cyan-300"
+          >
+            Sign in
+          </Link>
           </div>
 
           <button className="rounded-full bg-cyan-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 md:hidden">
@@ -42,13 +45,18 @@ export default function Home() {
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-          <button className="rounded-full bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-300">
+          <Link
+            href="/sign-up"
+            className="rounded-full bg-cyan-400 px-6 py-3 text-center font-semibold text-slate-950 transition hover:bg-cyan-300"
+          >
             Create your study plan
-          </button>
-
-          <button className="rounded-full border border-slate-700 px-6 py-3 font-semibold text-slate-200 transition hover:border-cyan-300 hover:text-cyan-300">
+          </Link>
+          <a
+            href="#features"
+            className="rounded-full border border-slate-700 px-6 py-3 text-center font-semibold text-slate-200 transition hover:border-cyan-300 hover:text-cyan-300"
+          >
             Explore features
-          </button>
+          </a>
         </div>
       </section>
       <section id="features" className="bg-slate-900 px-6 py-20 sm:px-10 lg:px-16">
