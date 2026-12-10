@@ -10,6 +10,8 @@ const navigationItems = [
   { label: "Overview", href: "/dashboard" },
   { label: "Subjects", href: "/dashboard/subjects" },
   { label: "Tasks", href: "/dashboard/tasks" },
+  { label: "Focus timer", href: "/dashboard/focus" },
+  { label: "AI planner", href: "/dashboard/planner" },
   { label: "Analytics", href: "/dashboard/analytics" },
 ];
 
