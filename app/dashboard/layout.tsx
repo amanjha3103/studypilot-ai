@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import SignOutButton from "./sign-out-button";
 
 type DashboardLayoutProps = {
   children: ReactNode;
@@ -22,6 +23,13 @@ export default function DashboardLayout({
           <Link href="/" className="text-xl font-bold">
             StudyPilot <span className="text-cyan-300">AI</span>
           </Link>
+        </div>
+        <div className="flex items-center gap-4">
+          <Link href="/" className="text-xl font-bold">
+            StudyPilot <span className="text-cyan-300">AI</span>
+          </Link>
+
+          <SignOutButton />
         </div>
       </header>
 

@@ -110,6 +110,8 @@
 - Added daily study time, study style, and timezone to planner context.
 - Updated the AI prompt to respect student preferences.
 - Verified personalized plan generation.
+- Added the dashboard sign-out button.
+- Verified sign-out clears the session and redirects to sign-in.
 ## Current Technology
 
 - Next.js 16.5.0
