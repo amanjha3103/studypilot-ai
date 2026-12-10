@@ -1,5 +1,12 @@
+
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
+
+
 export default function Home() {
+  const [menuOpen, setMenuOpen] = useState(false);
   return (
     <main className="min-h-screen bg-slate-950 text-white">
       <nav className="border-b border-slate-800">
@@ -25,11 +32,31 @@ export default function Home() {
           </Link>
           </div>
 
-          <button className="rounded-full bg-cyan-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 md:hidden">
-            Menu
+          <button
+            onClick={() => setMenuOpen((open) => !open)}
+            className="rounded-full bg-cyan-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 md:hidden"
+          >
+            {menuOpen ? "Close" : "Menu"}
           </button>
         </div>
       </nav>
+      {menuOpen && (
+      <div className="border-b border-slate-800 bg-slate-900 px-6 py-4 md:hidden">
+        <div className="flex flex-col gap-4 text-sm text-slate-300">
+          <a href="#features" onClick={() => setMenuOpen(false)}>
+            Features
+          </a>
+
+          <a href="#how-it-works" onClick={() => setMenuOpen(false)}>
+            How it works
+          </a>
+
+          <Link href="/sign-in" onClick={() => setMenuOpen(false)}>
+            Sign in
+          </Link>
+        </div>
+      </div>
+    )}
       <section className="mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-6 py-24 sm:px-10 lg:px-16">
         <p className="mb-6 text-sm font-semibold uppercase tracking-[0.3em] text-cyan-300">
           AI-powered study planning
